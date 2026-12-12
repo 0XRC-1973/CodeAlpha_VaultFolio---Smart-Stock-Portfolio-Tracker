@@ -1,0 +1,34 @@
+{
+  "demo": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "full_name": "Alex Mercer",
+    "email": "alex@stockpulse.io",
+    "bio": "Tech & Growth Equity Investor",
+    "cash_balance": 10220.0,
+    "portfolio": {
+      "NVDA": 10,
+      "NFLX": 1
+    },
+    "joined": "12 Dec 2026",
+    "avatar_path": "avatars/demo_avatar.png"
+  },
+  "rimish@2004": {
+    "password": "2f939055e69ecb30d3352ac74dcd2f287329d678e55186f06552f5c89fd07f0d",
+    "full_name": "Rimish Chandra Srivastava",
+    "email": "zgdx2004@gmail.com",
+    "bio": "Retail Equity Investor",
+    "cash_balance": 10000.0,
+    "portfolio": {},
+    "joined": "12 Dec 2026"
+  },
+  "rimish@2003": {
+    "password": "2f939055e69ecb30d3352ac74dcd2f287329d678e55186f06552f5c89fd07f0d",
+    "full_name": "Rimish Chandra Srivastava",
+    "email": "zgdx2004@gmail.com",
+    "bio": "Retail Equity Investor",
+    "avatar_path": "avatars/rimish@2003_avatar.png",
+    "cash_balance": 10000.0,
+    "portfolio": {},
+    "joined": "12 Dec 2026"
+  }
+}
