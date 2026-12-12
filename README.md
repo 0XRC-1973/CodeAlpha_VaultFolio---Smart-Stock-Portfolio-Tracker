@@ -1,4 +1,4 @@
-# 📈 StockPulse Pro — Smart Stock Portfolio Tracker
+# 📈 VaultFolio — Smart Stock Portfolio Tracker
 
 **StockPulse Pro** is a modern, light-mode fintech desktop application built with Python and Tkinter for **Task 2 of the CodeAlpha Python Programming Internship**. It allows users to securely log in, manage a personalized stock portfolio using predefined market prices, monitor live portfolio allocation weights, customize their investor profile with a circular avatar, and export financial statements in `.CSV` and `.TXT` formats.
 
